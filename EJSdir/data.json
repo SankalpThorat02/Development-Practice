@@ -1,0 +1,47 @@
+{
+  "cats": {
+    "name": "cats",
+    "followers": 25000,
+    "following": 5,
+    "posts": [
+      {
+        "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+        "likes": 200,
+        "comments": 17
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1595433707802-6b2626ef1c91",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f",
+        "likes": 1065,
+        "comments": 200
+      }
+    ]
+  },
+
+  "dogs": {
+    "name": "dogs",
+    "followers": 42000,
+    "following": 12,
+    "posts": [
+      {
+        "image": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8",
+        "likes": 540,
+        "comments": 45
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1507149833265-60c372daea22",
+        "likes": 890,
+        "comments": 73
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+        "likes": 1540,
+        "comments": 321
+      }
+    ]
+  }
+}
